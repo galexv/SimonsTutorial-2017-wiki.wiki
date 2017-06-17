@@ -4,8 +4,12 @@ To login:
 
 1. Find your username below;
 1. Download the corresponding `user??.pem` file;
-1. Change the permission of the file to `400`: "`chmod 400 user??.pem`"
-1. Use the file to connect to the designated machine: `ssh -i user??.pem user??@12.34.56.78`
+1. Change the permission of the file to `400`:
+
+   `chmod 400 user??.pem`
+1. Use the file to connect to the designated machine:
+
+   `ssh -i user??.pem user??@12.34.56.78`
 
 ***
 
